@@ -12,7 +12,7 @@ The site is built to be responsive, fast, and accessible, providing visitors wit
 
 The Bekur Tech website is hosted free of charge using **GitHub Pages**.
 
-**Live URL: https://bekurtecheth.github.io/bekurtechsite/
+**Live URL: https://bekurtecheth.github.io/bekurtech/
 
 ---
 
@@ -34,3 +34,4 @@ The site is a static project built using standard web technologies:
 * **JavaScript (Vanilla or framework):** For interactive elements and functionality.
 
 ---
+
